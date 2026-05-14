@@ -1,0 +1,22 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Backend
+backend/__pycache__/
+backend/*.py[cod]
+backend/app.db
+backend/*.sqlite3
+backend/.venv/
+backend/venv/
+backend/.env
+backend/.env.*
+
+# OS / alati
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
